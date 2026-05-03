@@ -74,7 +74,7 @@
     "babel-preset-env": "2.0.0-beta.2",
     "babel-register": "7.0.0-beta.2",
     "chai": "^4.0.2",
-    "codecov": "^2.2.0",
+    "codecov": "^3.7.1",
     "compat-table": "kangax/compat-table#b8477cc0f6d65c000c46213e654d19f350de9fa8",
     "eslint": "^4.8.0",
     "eslint-config-babel": "^7.0.2",
